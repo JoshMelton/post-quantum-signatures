@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned Merkle-Damgard padding exact: zero count below block size, whole blocks, least such count, zero iff already whole, periodic",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2038-85fed902c639-b3f7263cdf4f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49787538810",
-      "updatedAt": "2026-12-16T12:32:16.345Z",
+      "updatedAt": "2026-12-16T12:32:21.173Z",
       "commentId": 7769889126,
       "githubAuthorId": 96245004,
       "prCreatedAt": "2026-12-15T00:19:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T12:32:21.173Z"
     },
     {
       "id": "pr-2102-ff4c8d4f6169-308dabebf5b9",
