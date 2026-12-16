@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "PAKE dictionary frontier: q sessions crack exactly the distinct in-dictionary guesses, unique salts multiply offline work by exactly N",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1910-0449128eacac-1d67101e6a61.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49742684267",
-      "updatedAt": "2026-12-16T08:23:06.992Z",
+      "updatedAt": "2026-12-16T08:23:12.688Z",
       "commentId": 7708569456,
       "githubAuthorId": 109673087,
       "prCreatedAt": "2026-12-14T17:51:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T08:23:12.688Z"
     },
     {
       "id": "pr-1921-b92fe87792e2-7d1e59735418",
