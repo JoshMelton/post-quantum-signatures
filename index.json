@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned ECDSA signature encoding exact: reading returns r,s mod 256^32, round trip iff both below, fibers are residue classes, 64-byte gate",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2036-40b459750e13-701d94f5cde7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49787538810",
-      "updatedAt": "2026-12-16T11:48:54.550Z",
+      "updatedAt": "2026-12-16T11:48:59.791Z",
       "commentId": 7766986611,
       "githubAuthorId": 96245004,
       "prCreatedAt": "2026-12-15T00:15:19Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T11:48:59.791Z"
     },
     {
       "id": "pr-2087-44aea4664cbd-ad51a64c3b23",
