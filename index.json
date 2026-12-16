@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Bech32 polymod checksum exact frontier for PQ signature transport: superposition identity, unique 6-symbol checksum, bech32/bech32m targets",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2188-af312c38f821-49b1ab1ffbf4.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49787538810",
-      "updatedAt": "2026-12-16T13:49:51.691Z",
+      "updatedAt": "2026-12-16T13:49:57.290Z",
       "commentId": 7726702158,
       "githubAuthorId": 282217503,
       "prCreatedAt": "2026-12-15T07:04:17Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T13:49:57.290Z"
     },
     {
       "id": "pr-2195-3919c158d146-00e57a4ab0e9",
