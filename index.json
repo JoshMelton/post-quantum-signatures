@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Interval-support Winternitz digit OTS exact frontier: capacity recurrence, 81-position 128-bit floor, exact interval exposure and second-maximum laws (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2258-fe99c7b1f757-84dab35cdb98.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49880838817",
-      "updatedAt": "2026-12-16T21:55:03.381Z",
+      "updatedAt": "2026-12-16T21:55:08.409Z",
       "commentId": 7757023094,
       "githubAuthorId": 280393744,
       "prCreatedAt": "2026-12-15T13:39:58Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T21:55:08.409Z"
     },
     {
       "id": "pr-2055-3233ce562f56-ea7611ddfc18",
