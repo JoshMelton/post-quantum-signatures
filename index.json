@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WOTS+C counter-signalling census bound at pinned leanSPHINCS horizon: any s-bit signal recovers at most 2^s*r counters within r verifier hashes",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2113-0616edfa2e38-b5b878b95bf8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49719071388",
-      "updatedAt": "2026-12-16T04:41:29.104Z",
+      "updatedAt": "2026-12-16T04:41:33.632Z",
       "commentId": 7723027318,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-15T04:05:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T04:41:33.632Z"
     },
     {
       "id": "pr-1666-831a1c3f362a-f54ab4b3975d",
