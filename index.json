@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS domain addresses collide only at 32-bit truncation: node/FORS-node iff, FORS leaf=node only at height wrap, hash/keygen never meet",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1871-629b33855cb6-46192af68bcb.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49742684267",
-      "updatedAt": "2026-12-16T07:54:31.597Z",
+      "updatedAt": "2026-12-16T07:54:36.414Z",
       "commentId": 7721501932,
       "githubAuthorId": 280414461,
       "prCreatedAt": "2026-12-14T16:48:00Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T07:54:36.414Z"
     },
     {
       "id": "pr-1830-e2219bbcc45b-339fba5715bf",
