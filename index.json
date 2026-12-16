@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "SLH-DSA-SHA2-256 FORS root binding over pinned EthLib SHA-512: exact node dichotomy, authentication-path collision localization, and forest binding",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2209-2b100342f4f7-3d036e76fe1d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49880838817",
-      "updatedAt": "2026-12-16T20:16:28.532Z",
+      "updatedAt": "2026-12-16T20:16:33.107Z",
       "commentId": 7770155501,
       "githubAuthorId": 354752665,
       "prCreatedAt": "2026-12-15T09:02:54Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T20:16:33.107Z"
     },
     {
       "id": "pr-2202-e834d1094c55-238967697077",
