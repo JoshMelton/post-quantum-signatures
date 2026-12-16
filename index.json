@@ -11,17 +11,19 @@
       "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
       "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
       "title": "Submission PR #2190",
-      "status": "verifying",
+      "status": "invalid",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2190-3d718b78d4e4-8ff02d7e9df1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49724328915",
-      "updatedAt": "2026-12-16T05:13:16.827Z",
+      "updatedAt": "2026-12-16T05:13:26.029Z",
       "commentId": 7726816896,
       "githubAuthorId": 282599085,
       "prCreatedAt": "2026-12-15T07:06:20Z",
-      "needsResume": true
+      "failureKind": "intake-trivial",
+      "needsResume": false,
+      "decidedAt": "2026-12-16T05:13:26.029Z"
     },
     {
       "id": "pr-1524-20d293c6e1c7-ea945772d246",
