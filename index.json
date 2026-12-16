@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Group signatures: exact anonymity fibre sum t_i with uniformity iff, sharp token-reuse threshold m<=Q, opener collapse to 1, join-binding framing extraction",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1856-4afc2b39e2f2-b3eff712fd2a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49742684267",
-      "updatedAt": "2026-12-16T08:58:07.621Z",
+      "updatedAt": "2026-12-16T08:58:12.693Z",
       "commentId": 7764527635,
       "githubAuthorId": 350620374,
       "prCreatedAt": "2026-12-14T16:30:20Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T08:58:12.693Z"
     },
     {
       "id": "pr-1957-78ca593eef61-b2959c7b003b",
