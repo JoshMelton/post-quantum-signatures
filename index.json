@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Attained compressed-oracle recording threshold for WOTS+C chain lowering at a pinned leanSPHINCS one-time key",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2208-2fdf7d23e982-57b6b1e51641.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49880838817",
-      "updatedAt": "2026-12-16T20:13:11.797Z",
+      "updatedAt": "2026-12-16T20:13:16.919Z",
       "commentId": 7736125603,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-15T08:43:28Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T20:13:16.919Z"
     },
     {
       "id": "pr-2209-2b100342f4f7-3d036e76fe1d",
