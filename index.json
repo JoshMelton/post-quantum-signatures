@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Roaring container exact frontier for PQ signer sets: feasible (cardinality, runs) region, sharp array/bitmap/run argmin, packing injectivity",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2189-b4bb456c9342-77c771dfc6a8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49880838817",
-      "updatedAt": "2026-12-16T20:02:45.750Z",
+      "updatedAt": "2026-12-16T20:02:51.386Z",
       "commentId": 7773364866,
       "githubAuthorId": 282217503,
       "prCreatedAt": "2026-12-15T07:06:15Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T20:02:51.386Z"
     },
     {
       "id": "pr-2170-ea1fda6eb589-0a0ce6969022",
