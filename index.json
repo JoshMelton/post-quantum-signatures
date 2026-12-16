@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact EthLib XMSS sequential leaf-draw non-reuse, overflow iff, and WOTS+C antichain work-conservation laws",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2097-68b1b97cbec2-720c434ccc41.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49787538810",
-      "updatedAt": "2026-12-16T12:06:48.025Z",
+      "updatedAt": "2026-12-16T12:06:52.634Z",
       "commentId": 7721730115,
       "githubAuthorId": 241789846,
       "prCreatedAt": "2026-12-15T02:56:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T12:06:52.634Z"
     },
     {
       "id": "pr-2055-3233ce562f56-ea7611ddfc18",
