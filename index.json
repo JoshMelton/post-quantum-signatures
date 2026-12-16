@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2246-b6fa7ad3f97b-912c0e2e7ee3",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-623-cc72be8a5df1-a47173cfb577",
+            "points": "62",
+            "reason_excerpt": "Substantive mathematical reuse: the earlier record proves the 221-distinct-input lower bound, and the downstream proof reuses its single-block input analysis and counting lemmas to establish the strengthened 224 bound. This is more than importing a tracing interface or repeating the earlier theorem as a redundant conjunct; replacing it would require rebuilding the underlying distinctness argument. The downstream result separately adds three forced inputs and a bijective attaining construction, so the evidence supports a genuine extension rather than artificial splitting or duplicate credit. Th",
+            "reason_hash": "7f141f2aba4b729296ce30964ffcd67c167452635c0c35b1e9fd083771cf0280"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. Return the remaining 33 points to the downstream contributor; the upfront payout remains unchanged. Credit is limited to the demonstrated direct mathematical reuse, with no recursive propagation or separate award for citations, imports, or the downstream construction itself."
+      },
       "dependencies": [
         "pr-623-cc72be8a5df1-a47173cfb577"
       ],
       "report": "reports/pr-2246-b6fa7ad3f97b-912c0e2e7ee3.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49880838817",
-      "updatedAt": "2026-12-16T21:17:38.837Z",
+      "updatedAt": "2026-12-16T21:17:43.336Z",
       "commentId": 7765315886,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-15T13:07:05Z",
