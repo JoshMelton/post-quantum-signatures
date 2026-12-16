@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Bounded-advice forgery over pinned leanXMSS checks: exact A*r key frontier, equality iff every advice class full (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2581-a726d4d34433-babb8766bd9c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49919654729",
-      "updatedAt": "2026-12-16T23:51:36.978Z",
+      "updatedAt": "2026-12-16T23:51:42.270Z",
       "commentId": 7785253623,
       "githubAuthorId": 280566932,
       "prCreatedAt": "2026-12-16T20:42:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T23:51:42.270Z"
     },
     {
       "id": "pr-2262-b4346642377f-91985c279f2b",
