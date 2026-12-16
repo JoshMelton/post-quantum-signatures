@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Lipschitz pinned WinternitzDigit WOTS+C profiles exact frontier: slope vacuous iff d>=cap, rigid at d=0, antichain, sharp fault interval",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1771-a5ff4a26af35-0df171f1ac31.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49742684267",
-      "updatedAt": "2026-12-16T07:36:24.252Z",
+      "updatedAt": "2026-12-16T07:36:40.094Z",
       "commentId": 7748917726,
       "githubAuthorId": 282216830,
       "prCreatedAt": "2026-12-14T15:27:27Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T07:36:40.094Z"
     },
     {
       "id": "pr-1756-5ec798a37ee1-37e6aec234cb",
