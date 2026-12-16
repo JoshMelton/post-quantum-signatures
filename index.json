@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact distinguished-points parallel collision law over the leanSPHINCS digest space: binomial count, variance, trail closed form (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2040-3af8ea11378c-fcaa237cb984.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49742684267",
-      "updatedAt": "2026-12-16T09:55:50.814Z",
+      "updatedAt": "2026-12-16T09:55:57.028Z",
       "commentId": 7718805033,
       "githubAuthorId": 280230804,
       "prCreatedAt": "2026-12-15T00:26:13Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T09:55:57.028Z"
     },
     {
       "id": "pr-2026-ab4b91613e12-e27a298fbd4d",
