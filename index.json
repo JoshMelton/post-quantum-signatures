@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS hypertree walk: exactly 224 distinct Keccak-f inputs are forced, and a Keccak-state involution attains it (formal)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-2246-b6fa7ad3f97b-912c0e2e7ee3.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49880838817",
-      "updatedAt": "2026-12-16T21:09:21.078Z",
+      "updatedAt": "2026-12-16T21:09:25.218Z",
       "commentId": 7765315886,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-15T13:07:05Z",
