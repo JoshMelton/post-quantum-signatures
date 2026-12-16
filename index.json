@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Selective-disclosure FORS exact frontier: privacy fiber 2^(a*redacted), presentation hashes + a*redacted = k(a+1)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2138-00ab8cd9b908-53063d437b33.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/49787538810",
-      "updatedAt": "2026-12-16T13:00:12.506Z",
+      "updatedAt": "2026-12-16T13:00:16.771Z",
       "commentId": 7750737103,
       "githubAuthorId": 280230258,
       "prCreatedAt": "2026-12-15T05:25:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T13:00:16.771Z"
     },
     {
       "id": "pr-2156-23ba26b0bb18-4e2aaf75200d",
