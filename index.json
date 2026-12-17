@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Formal: exact total squared digit product over ordered distinct chain pairs of every constant-sum WOTS+C layer",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2390-455704962e1c-2f0f5d05eba5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50039267394",
-      "updatedAt": "2026-12-17T11:22:46.831Z",
+      "updatedAt": "2026-12-17T11:22:52.075Z",
       "commentId": 7756027864,
       "githubAuthorId": 133696369,
       "prCreatedAt": "2026-12-16T01:34:58Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T11:22:52.075Z"
     },
     {
       "id": "pr-1923-e42def69d597-487b89594c64",
