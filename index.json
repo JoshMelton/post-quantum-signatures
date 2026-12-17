@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "HD seed derivation by public tweak is invertible: one leaked child recovers parent, all N siblings, N*N grandchildren; PRF need not (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2041-a1fb1688f0e0-22477491c40c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50122364954",
-      "updatedAt": "2026-12-17T18:30:16.242Z",
+      "updatedAt": "2026-12-17T18:30:21.981Z",
       "commentId": 7813227357,
       "githubAuthorId": 158509286,
       "prCreatedAt": "2026-12-15T00:27:22Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T18:30:21.981Z"
     },
     {
       "id": "pr-2047-2e753474f805-ce5c0f65a9c6",
