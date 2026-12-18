@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Fenwick prefix-proof exact frontier for XMSS leaf consumption: popcount blocks, dyadic minimum, exact totals",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2310-a7873066e74c-c09373b13da0.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50287886144",
-      "updatedAt": "2026-12-18T12:43:08.688Z",
+      "updatedAt": "2026-12-18T12:43:13.524Z",
       "commentId": 7788582143,
       "githubAuthorId": 279915499,
       "prCreatedAt": "2026-12-15T18:02:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T12:43:13.524Z"
     },
     {
       "id": "pr-2313-f30fa6910742-222729ef32dc",
