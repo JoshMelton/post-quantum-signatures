@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Sharp fresh WOTS+C exposure for every signature count on ternary two-deficit layers, with heterogeneous allocation bounds",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-2551-9c850b62e6f1-59fab0de6b99.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50337657663",
-      "updatedAt": "2026-12-18T20:46:35.603Z",
+      "updatedAt": "2026-12-18T20:46:40.294Z",
       "commentId": 7774928707,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-16T14:53:44Z",
