@@ -1,6 +1,81 @@
 {
   "entries": [
     {
+      "id": "pr-2469-6fcb8e1c438c-a7e462ce0d68",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 2469,
+      "head": "6fcb8e1c438caa660b98a5647cbf9992e186b275",
+      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Sharp EthLib authentication costs and optimal whole-packet corruption thresholds for a fixed committee",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2880",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2880",
+        "problem": "post-quantum-signatures",
+        "returned_points": "540",
+        "total_award_budgets": "314925",
+        "total_awarded": "313000",
+        "total_impact_points": "6464",
+        "total_initial_points": "306536",
+        "total_note_points": "17700",
+        "total_reserved_points": "1925",
+        "total_returned_points": "53756",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-2469-6fcb8e1c438c-a7e462ce0d68",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-2157-a75ef2c5e4bb-f158df9d8d4a",
+            "points": "15",
+            "reason_excerpt": "The credited excerpt proves the execution-linked identity helpers.length + opened.length = hashTrace.length + 1 for nonempty distinct antichain openings. The downstream proof establishes these conditions for each packet and applies the identity to obtain total helpers = rebuild calls + p - k, transferring its call-count extrema to helper and byte extrema. This is meaningful reuse of pinned execution infrastructure, not citation-only use. The underlying tree-conservation mathematics is known and replaceable, so it receives infrastructure credit rather than discovery credit.",
+            "reason_hash": "da72b15fb85117d8238b089ad0bc3232c6b8eadc876dc8ae90fc4b98e3446527"
+          },
+          {
+            "band": 2,
+            "id": "pr-561-779a77cb6d09-3cc0cdeaeaa3",
+            "points": "30",
+            "reason_excerpt": "The credited excerpt supplies an executable eligible-selection optimizer whose witness jointly minimizes internal Merkle hashes and fixed-width witness bytes. The downstream proof applies committeeOptima and projects Selection witnesses to marked rosters, transporting that simultaneous optimum to actual EthLib counts. This supports the selected theorem's eligible-committee and merged-authentication optimum, rather than merely supplying a data type or import. Replacing it would require re-establishing the eligible-selection optimization theorem, a substantive mathematical component distinct fro",
+            "reason_hash": "d961678931a0d4cedda9c551d792e1b269624c749ebb825fb3491dd938264ca2"
+          }
+        ],
+        "reason": "Award three bands total, transferring 45 points from the existing 45-point attribution reserve. The two awards recognize distinct demonstrated uses: execution-linked conservation and eligible-selection optimization. Neither receives credit for the downstream's new cut bounds, attaining routings, or cyclic extrema. The supplied evidence does not establish artificial splitting, circular attribution, or duplicate credit between these components; identities play no role. The existing 180-point upfront payout remains unchanged, the fixed 225-point result budget is preserved, and no recursive propag"
+      },
+      "dependencies": [
+        "pr-2157-a75ef2c5e4bb-f158df9d8d4a",
+        "pr-561-779a77cb6d09-3cc0cdeaeaa3"
+      ],
+      "report": "reports/pr-2469-6fcb8e1c438c-a7e462ce0d68.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
+      "updatedAt": "2026-12-18T18:24:46.238Z",
+      "commentId": 7765999310,
+      "githubAuthorId": 15322348,
+      "prCreatedAt": "2026-12-16T09:36:46Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T18:07:16.805Z"
+    },
+    {
       "id": "pr-2478-7877b553c161-2eaff2fe7884",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -136,81 +211,6 @@
       "githubAuthorId": 280337075,
       "prCreatedAt": "2026-12-16T10:51:10Z",
       "needsResume": true
-    },
-    {
-      "id": "pr-2469-6fcb8e1c438c-a7e462ce0d68",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 2469,
-      "head": "6fcb8e1c438caa660b98a5647cbf9992e186b275",
-      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Sharp EthLib authentication costs and optimal whole-packet corruption thresholds for a fixed committee",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "2880",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2880",
-        "problem": "post-quantum-signatures",
-        "returned_points": "540",
-        "total_award_budgets": "314925",
-        "total_awarded": "313000",
-        "total_impact_points": "6464",
-        "total_initial_points": "306536",
-        "total_note_points": "17700",
-        "total_reserved_points": "1925",
-        "total_returned_points": "53756",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-2469-6fcb8e1c438c-a7e462ce0d68",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-2157-a75ef2c5e4bb-f158df9d8d4a",
-            "points": "15",
-            "reason_excerpt": "The credited excerpt proves the execution-linked identity helpers.length + opened.length = hashTrace.length + 1 for nonempty distinct antichain openings. The downstream proof establishes these conditions for each packet and applies the identity to obtain total helpers = rebuild calls + p - k, transferring its call-count extrema to helper and byte extrema. This is meaningful reuse of pinned execution infrastructure, not citation-only use. The underlying tree-conservation mathematics is known and replaceable, so it receives infrastructure credit rather than discovery credit.",
-            "reason_hash": "da72b15fb85117d8238b089ad0bc3232c6b8eadc876dc8ae90fc4b98e3446527"
-          },
-          {
-            "band": 2,
-            "id": "pr-561-779a77cb6d09-3cc0cdeaeaa3",
-            "points": "30",
-            "reason_excerpt": "The credited excerpt supplies an executable eligible-selection optimizer whose witness jointly minimizes internal Merkle hashes and fixed-width witness bytes. The downstream proof applies committeeOptima and projects Selection witnesses to marked rosters, transporting that simultaneous optimum to actual EthLib counts. This supports the selected theorem's eligible-committee and merged-authentication optimum, rather than merely supplying a data type or import. Replacing it would require re-establishing the eligible-selection optimization theorem, a substantive mathematical component distinct fro",
-            "reason_hash": "d961678931a0d4cedda9c551d792e1b269624c749ebb825fb3491dd938264ca2"
-          }
-        ],
-        "reason": "Award three bands total, transferring 45 points from the existing 45-point attribution reserve. The two awards recognize distinct demonstrated uses: execution-linked conservation and eligible-selection optimization. Neither receives credit for the downstream's new cut bounds, attaining routings, or cyclic extrema. The supplied evidence does not establish artificial splitting, circular attribution, or duplicate credit between these components; identities play no role. The existing 180-point upfront payout remains unchanged, the fixed 225-point result budget is preserved, and no recursive propag"
-      },
-      "dependencies": [
-        "pr-2157-a75ef2c5e4bb-f158df9d8d4a",
-        "pr-561-779a77cb6d09-3cc0cdeaeaa3"
-      ],
-      "report": "reports/pr-2469-6fcb8e1c438c-a7e462ce0d68.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T18:10:18.616Z",
-      "commentId": 7765999310,
-      "githubAuthorId": 15322348,
-      "prCreatedAt": "2026-12-16T09:36:46Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-18T18:07:16.805Z"
     },
     {
       "id": "pr-2465-9496370a154c-01b3d047f604",
