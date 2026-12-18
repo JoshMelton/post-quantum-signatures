@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-2530-558e1cd35d01-6b5fbf15f5ed",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 2530,
+      "head": "558e1cd35d010ade8134ccab77814017f9926267",
+      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact change in fresh WOTS+C exposure probability under one further distinct signature, with a sharp equality criterion",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-467-f4ca290de023-f57d3037b5f5",
+        "pr-1558-1f723ff14e86-0538256eaad9"
+      ],
+      "report": "reports/pr-2530-558e1cd35d01-6b5fbf15f5ed.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50337657663",
+      "updatedAt": "2026-12-18T20:30:05.796Z",
+      "commentId": 7772933951,
+      "githubAuthorId": 15322348,
+      "prCreatedAt": "2026-12-16T13:49:50Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-2545-ac5e962df94a-080ffe061b63",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -23,34 +51,6 @@
       "commentId": 7774320412,
       "githubAuthorId": 10135872,
       "prCreatedAt": "2026-12-16T14:33:26Z",
-      "needsResume": true
-    },
-    {
-      "id": "pr-2530-558e1cd35d01-6b5fbf15f5ed",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 2530,
-      "head": "558e1cd35d010ade8134ccab77814017f9926267",
-      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact change in fresh WOTS+C exposure probability under one further distinct signature, with a sharp equality criterion",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-467-f4ca290de023-f57d3037b5f5",
-        "pr-1558-1f723ff14e86-0538256eaad9"
-      ],
-      "report": "reports/pr-2530-558e1cd35d01-6b5fbf15f5ed.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50337657663",
-      "updatedAt": "2026-12-18T20:29:44.817Z",
-      "commentId": 7772933951,
-      "githubAuthorId": 15322348,
-      "prCreatedAt": "2026-12-16T13:49:50Z",
       "needsResume": true
     },
     {
