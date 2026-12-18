@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "FORS+C multi-tree omission at the pinned leanSPHINCS shape cannot beat single omission: dominance, strictness, lift and maximal endpoint",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2661-005ea48f83a5-c93842d9c810.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50367963184",
-      "updatedAt": "2026-12-18T23:34:45.166Z",
+      "updatedAt": "2026-12-18T23:34:51.418Z",
       "commentId": 7810948235,
       "githubAuthorId": 280564648,
       "prCreatedAt": "2026-12-17T15:25:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T23:34:51.418Z"
     },
     {
       "id": "pr-2656-96aa81365ea7-5e6b334c4247",
