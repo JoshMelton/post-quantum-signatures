@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Sharp deletion-tolerant byte crossover and exact stripping spectrum for overlapping EthLib XMSS claim-set proofs",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-2485-d85dab4f650d-fe67aafb01bf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T18:39:19.106Z",
+      "updatedAt": "2026-12-18T18:39:25.811Z",
       "commentId": 7768548813,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-16T11:06:01Z",
