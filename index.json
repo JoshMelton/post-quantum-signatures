@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact hashcash admission-ticket reuse frontier for leanXMSS claim entries: double counting, ticket-budget byte bound, averaging reuse",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2319-7440031ca8db-29727317d152.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50322973725",
-      "updatedAt": "2026-12-18T15:38:13.681Z",
+      "updatedAt": "2026-12-18T15:38:18.430Z",
       "commentId": 7843237414,
       "githubAuthorId": 283084180,
       "prCreatedAt": "2026-12-15T18:33:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T15:38:18.430Z"
     },
     {
       "id": "pr-2047-2e753474f805-ce5c0f65a9c6",
