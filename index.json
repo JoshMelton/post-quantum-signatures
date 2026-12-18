@@ -13,17 +13,18 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned lazy random permutation exact frontier: partial-bijection invariant, recorded/fresh support dichotomy, fallback iff (formal)",
-      "status": "provisional",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2508-11dd72b1e068-b40bfed376e5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50335545713",
-      "updatedAt": "2026-12-18T19:28:57.362Z",
+      "updatedAt": "2026-12-18T19:29:02.791Z",
       "commentId": 7771584814,
       "githubAuthorId": 280399015,
       "prCreatedAt": "2026-12-16T12:34:33Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false
     },
     {
       "id": "pr-2506-3a17ad0b5c74-1ee871e68456",
