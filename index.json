@@ -24,11 +24,11 @@
         "problem": "post-quantum-signatures",
         "returned_points": "542",
         "total_award_budgets": "315850",
-        "total_awarded": "313925",
-        "total_impact_points": "6572",
+        "total_awarded": "313970",
+        "total_impact_points": "6617",
         "total_initial_points": "307353",
         "total_note_points": "17700",
-        "total_reserved_points": "1925",
+        "total_reserved_points": "1880",
         "total_returned_points": "53833",
         "transferable": false
       },
@@ -68,11 +68,11 @@
       ],
       "report": "reports/pr-2485-d85dab4f650d-fe67aafb01bf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T18:53:48.930Z",
+      "updatedAt": "2026-12-18T18:53:54.265Z",
       "commentId": 7768548813,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-16T11:06:01Z",
-      "needsResume": true,
+      "needsResume": false,
       "decidedAt": "2026-12-18T18:45:32.008Z"
     },
     {
