@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "XMSS^MT stack of pinned leanXMSS units exact: layer-j keypair multiplicity 2^(32j), one-time iff bottom layer, sig d*1556 bytes + 32-byte key (0 hypotheses)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2315-d5ba2ee2369f-1e97f82b6029.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50287886144",
-      "updatedAt": "2026-12-18T13:01:11.093Z",
+      "updatedAt": "2026-12-18T13:01:17.139Z",
       "commentId": 7834535120,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-15T18:15:52Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T13:01:17.139Z"
     },
     {
       "id": "pr-1182-59f00d0ea678-5ad7e885bc0d",
