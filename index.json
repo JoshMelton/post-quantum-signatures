@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2481-505b87f4c4d3-122282879142",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-467-f4ca290de023-f57d3037b5f5",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof applies the earlier minimum-compromise theorem, including its lower bound and extremal witness, to establish that winning distinct families exist exactly when Kcomp <= r <= N. Its two zero-cover implications also identify full exposure with absence of missed chains, connecting the new moment census and failure bounds to the established exposure event. Replacing this dependency would require reconstructing these mathematical results, not merely changing definitions or imports. These related uses receive one combined award.",
+            "reason_hash": "16ddc6946113133c51e74a983fb23ac4bd75b61e942a4245c6d3782339c07a16"
+          },
+          {
+            "band": 1,
+            "id": "pr-1558-1f723ff14e86-0538256eaad9",
+            "points": "21",
+            "reason_excerpt": "Useful but readily replaceable known infrastructure: the downstream proof extracts the pinned zero-digit caps of 19 and 21 and applies them through its zero-occurrence counting argument to prove at least 64-19r and 64-21r missed chains. This supports explicit deterministic conclusions, rather than merely supplying a citation. However, these elementary digit-sum bounds could be rederived directly and do not establish the new census or exact half-population thresholds. The two profile applications are counted together, without discovery credit.",
+            "reason_hash": "a0c5644292187a0b1053104452add2248ef6557c1f2971d39dcaff49b66a1876"
+          }
+        ],
+        "reason": "Allocate three bands total: 63 points from the existing 65-point reserve, returning 2 points to the downstream contributor while leaving the 260-point upfront payout unchanged. The awards distinguish the substantive exposure and extremal dependency from the elementary pinned-profile bounds; neither counts the downstream census as earlier work. The supplied evidence supports actual mathematical reuse without demonstrated circular attribution or duplicate awards. No unusually strong impact warranting band3 is established. Identity and account arrangements play no role, and no additional points o"
+      },
       "dependencies": [
         "pr-467-f4ca290de023-f57d3037b5f5",
         "pr-1558-1f723ff14e86-0538256eaad9"
       ],
       "report": "reports/pr-2481-505b87f4c4d3-122282879142.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T18:28:06.459Z",
+      "updatedAt": "2026-12-18T18:28:11.409Z",
       "commentId": 7767751491,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-16T10:41:00Z",
