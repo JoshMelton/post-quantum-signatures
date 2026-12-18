@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "The pure FORS+C signature-size floor at 2^20 signatures is exactly 3,256 bytes (compressed predicate, Regime A box)",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1100",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-2378-2b9e78f8aa9a-8258077ba3a7",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -69,7 +69,7 @@
       ],
       "report": "reports/pr-2378-2b9e78f8aa9a-8258077ba3a7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T16:56:38.175Z",
+      "updatedAt": "2026-12-18T16:56:45.472Z",
       "commentId": 7842376445,
       "githubAuthorId": 206664117,
       "prCreatedAt": "2026-12-15T22:34:15Z",
