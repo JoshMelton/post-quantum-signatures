@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact random-reuse compromise time of a constant-sum WOTS+C layer: tail law, expected signatures and second moment",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2646-39db842423d6-a1516b220178.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50337678510",
-      "updatedAt": "2026-12-18T22:54:34.474Z",
+      "updatedAt": "2026-12-18T22:54:39.980Z",
       "commentId": 7806828793,
       "githubAuthorId": 83445175,
       "prCreatedAt": "2026-12-17T12:59:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T22:54:39.980Z"
     },
     {
       "id": "pr-2645-89cb50b30c54-1e2f00997f9c",
