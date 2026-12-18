@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned leanSPHINCS addressed hash input framing exact: seed, ADRS and payload jointly injective, no cross-domain alias",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2538-ca583ebbc85f-9dfe54e73eda.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50316269266",
-      "updatedAt": "2026-12-18T14:51:37.568Z",
+      "updatedAt": "2026-12-18T14:51:43.592Z",
       "commentId": 7840451141,
       "githubAuthorId": 279915592,
       "prCreatedAt": "2026-12-16T14:10:57Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T14:51:43.592Z"
     },
     {
       "id": "pr-2047-2e753474f805-ce5c0f65a9c6",
