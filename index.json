@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-2481-505b87f4c4d3-122282879142",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 2481,
+      "head": "505b87f4c4d3a886ca70b87239e9c77f62dcabdf",
+      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact 50% full-exposure thresholds for distinct WOTS+C encodings including pinned leanXMSS and leanSPHINCS",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-467-f4ca290de023-f57d3037b5f5",
+        "pr-1558-1f723ff14e86-0538256eaad9"
+      ],
+      "report": "reports/pr-2481-505b87f4c4d3-122282879142.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
+      "updatedAt": "2026-12-18T18:22:25.048Z",
+      "commentId": 7767751491,
+      "githubAuthorId": 15322348,
+      "prCreatedAt": "2026-12-16T10:41:00Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-2478-7877b553c161-2eaff2fe7884",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -75,34 +103,6 @@
       "commentId": 7846166968,
       "githubAuthorId": 280337075,
       "prCreatedAt": "2026-12-16T10:51:10Z",
-      "needsResume": true
-    },
-    {
-      "id": "pr-2481-505b87f4c4d3-122282879142",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 2481,
-      "head": "505b87f4c4d3a886ca70b87239e9c77f62dcabdf",
-      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact 50% full-exposure thresholds for distinct WOTS+C encodings including pinned leanXMSS and leanSPHINCS",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-467-f4ca290de023-f57d3037b5f5",
-        "pr-1558-1f723ff14e86-0538256eaad9"
-      ],
-      "report": "reports/pr-2481-505b87f4c4d3-122282879142.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T18:17:13.274Z",
-      "commentId": 7767751491,
-      "githubAuthorId": 15322348,
-      "prCreatedAt": "2026-12-16T10:41:00Z",
       "needsResume": true
     },
     {
