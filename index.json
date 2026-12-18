@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact two-block composition frontier for leanXMSS signature batches: largest unattainable total, dichotomy, uniqueness",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2314-8877f3d78373-8d905b800858.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50287886144",
-      "updatedAt": "2026-12-18T12:57:01.454Z",
+      "updatedAt": "2026-12-18T12:57:06.125Z",
       "commentId": 7810064445,
       "githubAuthorId": 279907293,
       "prCreatedAt": "2026-12-15T18:08:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T12:57:06.125Z"
     },
     {
       "id": "pr-2315-d5ba2ee2369f-1e97f82b6029",
