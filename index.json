@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Adaptive XMSS audits with early stopping: exact work, miss tradeoff and equality for arbitrary finite seeds",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-2496-44c5c002ea4a-8c2fd172c3ac.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T18:57:37.084Z",
+      "updatedAt": "2026-12-18T18:57:41.721Z",
       "commentId": 7770049328,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-16T12:06:07Z",
