@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact OptimalOTS signature-cap thresholds: least size and rejection floors below the admissible cap",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2531-b6834bf31ae4-daf7d3841720.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50337657663",
-      "updatedAt": "2026-12-18T20:24:01.063Z",
+      "updatedAt": "2026-12-18T20:24:06.439Z",
       "commentId": 7773097512,
       "githubAuthorId": 280560877,
       "prCreatedAt": "2026-12-16T13:52:36Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T20:24:06.439Z"
     },
     {
       "id": "pr-2530-558e1cd35d01-6b5fbf15f5ed",
