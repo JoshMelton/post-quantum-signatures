@@ -20,7 +20,31 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2378-2b9e78f8aa9a-8258077ba3a7",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-183-997d02fb875d-aa96b56e2df1",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: jins20, single20, kb20 and insec20 directly apply the earlier general-query Jensen, single-occupancy, power and window bounds. byte_floor20 also uses its WOTS word-count machinery throughout the universal exclusion. Replacing this package would require substantial mathematical reconstruction, not merely changing imports. Credit is for that reused machinery, not the unused 2^16 floor or predicate naming; the regenerated 2^20 certificates remain downstream work.",
+            "reason_hash": "972b108305c1e5c357eff790c27a6f2d58f2f84418ebd4ff011834f409991556"
+          },
+          {
+            "band": 1,
+            "id": "pr-187-bb91448efb5d-96a66907e6f6",
+            "points": "31",
+            "reason_excerpt": "The proof extracts hatt.2.2, the exact certified 3256-byte witness, and uses it to establish membership in both IsLeast statements. This supplies the attainment half rather than merely citing an example. Its impact is useful but bounded and replaceable by recertifying the already-known parameter tuple. The repeated witness conjunct and restricted hypertree exactness do not earn separate credit, and its inherited pr-183 lower bound is not counted again.",
+            "reason_hash": "a16c13706de727b31553413117e0f8779a90985d610f5144073683bad275376c"
+          }
+        ],
+        "reason": "Allocate three bands total: 93 points from the existing 95-point reserve, returning 2 points to the downstream contributor and leaving the upfront payout unchanged. pr-538 genuinely supplies compressedRisk_le for the quantitative margin conjunct, but its 144-bit floors are unused. The demonstrated application is a limited, replaceable use of known moment infrastructure in an auxiliary refinement; it does not justify displacing either core dependency within the global ceiling. Import assembly benefits and discarded key-reference terms receive no credit. The evidence supports a forward extension"
+      },
       "dependencies": [
         "pr-183-997d02fb875d-aa96b56e2df1",
         "pr-187-bb91448efb5d-96a66907e6f6",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-2378-2b9e78f8aa9a-8258077ba3a7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T16:46:58.018Z",
+      "updatedAt": "2026-12-18T16:47:03.837Z",
       "commentId": 7842376445,
       "githubAuthorId": 206664117,
       "prCreatedAt": "2026-12-15T22:34:15Z",
