@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Two-sided EthLib SSZ generalized-index <-> Merkle Position bijection, gindexConcat/Rebase round-trip, and injective EIP-7916 progressive XMSS registry spine",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2292-a2ee5db709b2-dba4fb754638.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50287886144",
-      "updatedAt": "2026-12-18T12:16:30.934Z",
+      "updatedAt": "2026-12-18T12:16:36.226Z",
       "commentId": 7739634881,
       "githubAuthorId": 200510351,
       "prCreatedAt": "2026-12-15T15:11:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T12:16:36.226Z"
     },
     {
       "id": "pr-2284-e3c745af38d8-ddcc58f54011",
