@@ -20,14 +20,38 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2496-44c5c002ea4a-8c2fd172c3ac",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-1448-c1adb1242b0b-50c98842129d",
+            "points": "15",
+            "reason_excerpt": "Useful but replaceable semantic infrastructure. The credited record states that acceptance requires decoded entries with accepted signatures, 'covering every claim.' The downstream proof applies the exact acceptance characterization to Q, then uses successful decoding, exact coverage and allOK to establish verifier acceptance iff the labelled bad set is empty. This substantively connects the abstract audit model to the pinned verifier, rather than merely citing or importing it. However, it does not supply the new work identity, minimax inequality or equality analysis, so discovery-level impact",
+            "reason_hash": "3b673257d27d4ab8a55df6f755f0e7e1f6c56afbc132e51b535cba0525384af4"
+          },
+          {
+            "band": 1,
+            "id": "pr-1456-219ee186e70e-c6d071e0e56f",
+            "points": "15",
+            "reason_excerpt": "Useful but replaceable accounting infrastructure. The credited record establishes that 'every claim-set proveAggregates output is exactly 1620 bytes per entry, for every signer.' The downstream proof extracts this identity and rewrites using the supplied output, entry-list identity and label cardinality to prove Q.data.size = 1620 * U.card. This gives an exact serialized-cost interpretation to the audit population, including repeated entries. Its role is concrete but confined to accounting; it does not establish the adaptive tradeoff.",
+            "reason_hash": "5f15e0f757cf0d5b128a785a18c9c6aabae7e793759ae40e4cfdf708ac91d0c2"
+          }
+        ],
+        "reason": "Award two bands total: 30 points from the existing 45-point reserve. The dependencies provide distinct semantic and byte-accounting connections, not duplicate credit for the same mathematical step. Their verified use supports modest infrastructure impact, but both remain replaceable and neither drives the downstream combinatorial advance. The supplied evidence shows no circular attribution or artificial splitting warranting rejection of these limited awards. Leave the third band unallocated: 15 points return to the downstream contributor. The existing 180-point upfront payout remains unchanged"
+      },
       "dependencies": [
         "pr-1448-c1adb1242b0b-50c98842129d",
         "pr-1456-219ee186e70e-c6d071e0e56f"
       ],
       "report": "reports/pr-2496-44c5c002ea4a-8c2fd172c3ac.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T19:07:29.822Z",
+      "updatedAt": "2026-12-18T19:07:35.591Z",
       "commentId": 7770049328,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-16T12:06:07Z",
