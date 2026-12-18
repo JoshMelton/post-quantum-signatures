@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned SHA-256 schedule window is an exact permutation: explicit inverse, next windows agree iff windows agree (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2613-75ad6e3c71b2-6fea4b2a2207.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50337678510",
-      "updatedAt": "2026-12-18T22:29:05.252Z",
+      "updatedAt": "2026-12-18T22:29:10.450Z",
       "commentId": 7811472308,
       "githubAuthorId": 280566932,
       "prCreatedAt": "2026-12-17T00:42:25Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T22:29:10.450Z"
     },
     {
       "id": "pr-2635-0083a3da1494-97c0bbf6532c",
