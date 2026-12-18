@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact without-replacement grinding law for the EthLib XMSS leaf counter: hazard, mean, second moment, geometric domination",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2347-34f5172fd31e-1bf833ebf976.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50189780036",
-      "updatedAt": "2026-12-18T00:21:46.603Z",
+      "updatedAt": "2026-12-18T00:21:52.278Z",
       "commentId": 7748147811,
       "githubAuthorId": 282210887,
       "prCreatedAt": "2026-12-15T20:04:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T00:21:52.278Z"
     },
     {
       "id": "pr-2047-2e753474f805-ce5c0f65a9c6",
