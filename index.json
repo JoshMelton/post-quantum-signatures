@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact acceptance frontier for pinned leanXMSS verification: codeword gate precedence and root-equality dichotomy (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2463-993c617953b3-8c6bbc7f833a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50331623731",
-      "updatedAt": "2026-12-18T18:01:47.000Z",
+      "updatedAt": "2026-12-18T18:01:52.535Z",
       "commentId": 7811319963,
       "githubAuthorId": 280570574,
       "prCreatedAt": "2026-12-16T08:57:54Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T18:01:52.535Z"
     },
     {
       "id": "pr-2357-29dc290635c0-0cda9cf7938c",
