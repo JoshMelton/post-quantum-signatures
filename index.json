@@ -1,6 +1,81 @@
 {
   "entries": [
     {
+      "id": "pr-2551-9c850b62e6f1-59fab0de6b99",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 2551,
+      "head": "9c850b62e6f1d5e30afb186f63398709d2bed64f",
+      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Sharp fresh WOTS+C exposure for every signature count on ternary two-deficit layers, with heterogeneous allocation bounds",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3959",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3959",
+        "problem": "post-quantum-signatures",
+        "returned_points": "559",
+        "total_award_budgets": "319800",
+        "total_awarded": "317875",
+        "total_impact_points": "6710",
+        "total_initial_points": "311165",
+        "total_note_points": "17700",
+        "total_reserved_points": "1925",
+        "total_returned_points": "54485",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-2551-9c850b62e6f1-59fab0de6b99",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-467-f4ca290de023-f57d3037b5f5",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse of the exact compromise threshold, not merely its definitions: applying the compromise theorem to the downstream failed-set cover yields the universal Kcomp lower bound, while its full-cover witness supports padding to every larger signature count. With Kcomp = v, this completes the final regime of the sharp ternary formula. This is a distinct extremal input beyond routine infrastructure, although the downstream intermediate-regime optimizations remain new work.",
+            "reason_hash": "4d154653e2c9d09a50e7440204a66a7af82cec2da0c6a787f13c237ee0c897e3"
+          },
+          {
+            "band": 1,
+            "id": "pr-1558-1f723ff14e86-0538256eaad9",
+            "points": "15",
+            "reason_excerpt": "The pinned base-four digit-census equations are concretely reused to convert the failed-set cover into the aggregate histogram obstruction 192 + 2N1 + N2 <= |F|(192 - t). This supports a proved downstream inequality rather than serving as a citation or import. The reused census identities are elementary, readily replaceable infrastructure; the evidence supports modest infrastructure impact, not discovery credit or a higher band.",
+            "reason_hash": "83ec9f7ea1ad5d801693a5e1ae71579a1fb527ddf0b2ed4dd53a203e25005173"
+          }
+        ],
+        "reason": "Allocate three bands total, transferring 45 points from the existing 45-point reserve without changing the 180-point upfront payout or the fixed 225-point result budget. The awards recognize separate mathematical inputs: an extremal compromise threshold with attaining covers, and elementary digit-count infrastructure. Verified proof-body use is supplemented by concrete downstream roles and an assessment of replaceability. The supplied evidence does not establish artificial splitting, circular attribution, or duplicate credit for these two inputs. No recursive propagation or identity-based adju"
+      },
+      "dependencies": [
+        "pr-467-f4ca290de023-f57d3037b5f5",
+        "pr-1558-1f723ff14e86-0538256eaad9"
+      ],
+      "report": "reports/pr-2551-9c850b62e6f1-59fab0de6b99.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50337657663",
+      "updatedAt": "2026-12-18T20:59:51.247Z",
+      "commentId": 7774928707,
+      "githubAuthorId": 15322348,
+      "prCreatedAt": "2026-12-16T14:53:44Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T20:52:20.657Z"
+    },
+    {
       "id": "pr-2566-83f1ddae2999-8b50ef04e124",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -108,81 +183,6 @@
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-16T16:47:46Z",
       "needsResume": true
-    },
-    {
-      "id": "pr-2551-9c850b62e6f1-59fab0de6b99",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 2551,
-      "head": "9c850b62e6f1d5e30afb186f63398709d2bed64f",
-      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Sharp fresh WOTS+C exposure for every signature count on ternary two-deficit layers, with heterogeneous allocation bounds",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "3959",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "3959",
-        "problem": "post-quantum-signatures",
-        "returned_points": "559",
-        "total_award_budgets": "319800",
-        "total_awarded": "317875",
-        "total_impact_points": "6710",
-        "total_initial_points": "311165",
-        "total_note_points": "17700",
-        "total_reserved_points": "1925",
-        "total_returned_points": "54485",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-2551-9c850b62e6f1-59fab0de6b99",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-467-f4ca290de023-f57d3037b5f5",
-            "points": "30",
-            "reason_excerpt": "Substantive reuse of the exact compromise threshold, not merely its definitions: applying the compromise theorem to the downstream failed-set cover yields the universal Kcomp lower bound, while its full-cover witness supports padding to every larger signature count. With Kcomp = v, this completes the final regime of the sharp ternary formula. This is a distinct extremal input beyond routine infrastructure, although the downstream intermediate-regime optimizations remain new work.",
-            "reason_hash": "4d154653e2c9d09a50e7440204a66a7af82cec2da0c6a787f13c237ee0c897e3"
-          },
-          {
-            "band": 1,
-            "id": "pr-1558-1f723ff14e86-0538256eaad9",
-            "points": "15",
-            "reason_excerpt": "The pinned base-four digit-census equations are concretely reused to convert the failed-set cover into the aggregate histogram obstruction 192 + 2N1 + N2 <= |F|(192 - t). This supports a proved downstream inequality rather than serving as a citation or import. The reused census identities are elementary, readily replaceable infrastructure; the evidence supports modest infrastructure impact, not discovery credit or a higher band.",
-            "reason_hash": "83ec9f7ea1ad5d801693a5e1ae71579a1fb527ddf0b2ed4dd53a203e25005173"
-          }
-        ],
-        "reason": "Allocate three bands total, transferring 45 points from the existing 45-point reserve without changing the 180-point upfront payout or the fixed 225-point result budget. The awards recognize separate mathematical inputs: an extremal compromise threshold with attaining covers, and elementary digit-count infrastructure. Verified proof-body use is supplemented by concrete downstream roles and an assessment of replaceability. The supplied evidence does not establish artificial splitting, circular attribution, or duplicate credit for these two inputs. No recursive propagation or identity-based adju"
-      },
-      "dependencies": [
-        "pr-467-f4ca290de023-f57d3037b5f5",
-        "pr-1558-1f723ff14e86-0538256eaad9"
-      ],
-      "report": "reports/pr-2551-9c850b62e6f1-59fab0de6b99.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50337657663",
-      "updatedAt": "2026-12-18T20:54:30.926Z",
-      "commentId": 7774928707,
-      "githubAuthorId": 15322348,
-      "prCreatedAt": "2026-12-16T14:53:44Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-18T20:52:20.657Z"
     },
     {
       "id": "pr-2572-13e5df62c5c4-76d218a3f4d1",
