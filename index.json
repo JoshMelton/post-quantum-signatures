@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned EthLib ofHexDigits exact capacity frontier: length-l hex digit strings biject with [0,16^l), carry and leading-zero aliasing classified",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2683-237a2dffb172-22df02223b7b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50367963184",
-      "updatedAt": "2026-12-19T00:27:55.072Z",
+      "updatedAt": "2026-12-19T00:28:01.835Z",
       "commentId": 7824045748,
       "githubAuthorId": 280219669,
       "prCreatedAt": "2026-12-17T23:06:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T00:28:01.835Z"
     },
     {
       "id": "pr-2702-c107b9903a44-623e52f65143",
