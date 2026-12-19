@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact composition-OTS dichotomy: composition codewords are an antichain, meet sum saturates iff equal, pinned fit iff l+h at most 97",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2992-8db6995a9c57-16a83fdb435c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50380720921",
-      "updatedAt": "2026-12-19T15:42:10.430Z",
+      "updatedAt": "2026-12-19T15:42:15.290Z",
       "commentId": 7860756740,
       "githubAuthorId": 322332735,
       "prCreatedAt": "2026-12-19T04:21:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T15:42:15.290Z"
     },
     {
       "id": "pr-2989-082a8ec1bf63-37b0487a29ad",
