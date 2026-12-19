@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "OptimalOTS hash-parent width exact frontier: injective iff parent fits hashBits, collisions forced above, coverage forced below (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2970-690e8fbb687a-7e8a156b4ea8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378558062",
-      "updatedAt": "2026-12-19T13:49:19.477Z",
+      "updatedAt": "2026-12-19T13:49:24.861Z",
       "commentId": 7859947014,
       "githubAuthorId": 283517659,
       "prCreatedAt": "2026-12-19T03:17:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:49:24.861Z"
     },
     {
       "id": "pr-2951-8dcb6f8a9c8c-4c8c7250e2b5",
