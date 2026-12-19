@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2670-7afa96b710f7-1bb31c8627cb",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-433-1480ddcf8e04-dcdb245f0ba4",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of the earlier scheme-specific correctness theorem, not merely an import or citation. The eligible excerpt establishes that successful signing implies verification succeeds and the signature has the requested leaf index. In the downstream proof, leanXmss_correct is applied to the replay function and signing-success hypothesis; its verification conjunct hc.1 closes the successful-signature case. Replacing this dependency would require reproving deterministic signer correctness, rather than substituting routine infrastructure. The leaf-index conjunct is unused and earns no addi",
+            "reason_hash": "4d7293c2f4765db1b53fdaa206d0c5f3be0d3438e4b7fc893897ee0093af1d62"
+          }
+        ],
+        "reason": "Award two bands for the demonstrated reuse of the deterministic correctness result. The downstream contribution adds monad-morphism transport and lazy-permutation replay; the earlier artifact supplies the substantive verification conclusion those steps transport. The evidence supports a genuine dependency rather than citation-only use, circular attribution, or artificial subdivision. It does not demonstrate unusually strong impact warranting band3, and the unused conjunct is not counted separately. The allocation transfers 62 points from the existing 95-point reserve; the remaining 33 return t"
+      },
       "dependencies": [
         "pr-433-1480ddcf8e04-dcdb245f0ba4"
       ],
       "report": "reports/pr-2670-7afa96b710f7-1bb31c8627cb.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378257290",
-      "updatedAt": "2026-12-19T12:07:53.128Z",
+      "updatedAt": "2026-12-19T12:07:58.732Z",
       "commentId": 7865948066,
       "githubAuthorId": 279929260,
       "prCreatedAt": "2026-12-17T16:13:11Z",
