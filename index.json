@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Message-hash length-extension exact dichotomy at pinned leanSPHINCS digest geometry: fiber iff, sponge iff trivial capacity",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2980-51ebfc7b20ea-99de2145c5bd.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378558062",
-      "updatedAt": "2026-12-19T14:19:01.795Z",
+      "updatedAt": "2026-12-19T14:19:07.098Z",
       "commentId": 7860168150,
       "githubAuthorId": 280394133,
       "prCreatedAt": "2026-12-19T03:34:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:19:07.098Z"
     },
     {
       "id": "pr-2627-02cc2be9b16a-22571f2d3bc2",
