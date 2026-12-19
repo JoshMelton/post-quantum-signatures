@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS two-level cache: top tree plus all 1,024 layer-1 trees give the pinned signatures with exactly 339,198 fewer Keccak-f (70.5%) (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1616-be55428ae599-66620aa67329.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50377213830",
-      "updatedAt": "2026-12-19T06:08:16.432Z",
+      "updatedAt": "2026-12-19T06:08:21.544Z",
       "commentId": 7861429818,
       "githubAuthorId": 39459650,
       "prCreatedAt": "2026-12-14T12:27:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T06:08:21.544Z"
     },
     {
       "id": "pr-2832-e46ce99f6af2-2431257f0aad",
