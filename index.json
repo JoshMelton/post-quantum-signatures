@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WOTS+ low-nibble-first verifier: honest iff equal nibbles, checksum invariant, signature always forges swapped message (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2889-b460f0d58b20-baeee2f1bec5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50377694061",
-      "updatedAt": "2026-12-19T09:26:14.286Z",
+      "updatedAt": "2026-12-19T09:26:18.657Z",
       "commentId": 7856038931,
       "githubAuthorId": 193806165,
       "prCreatedAt": "2026-12-18T23:14:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:26:18.657Z"
     },
     {
       "id": "pr-2884-a2657dea8617-f83c230c1e48",
