@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact claim-multiset frontier of pinned EthLib leanXMSS aggregate statements: membership, multiplicity, duplicate frontier (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2644-bb476deba216-b7b3ff658dac.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378558062",
-      "updatedAt": "2026-12-19T13:45:10.610Z",
+      "updatedAt": "2026-12-19T13:45:14.880Z",
       "commentId": 7866232011,
       "githubAuthorId": 280338562,
       "prCreatedAt": "2026-12-17T11:26:32Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:45:14.880Z"
     },
     {
       "id": "pr-2970-690e8fbb687a-7e8a156b4ea8",
