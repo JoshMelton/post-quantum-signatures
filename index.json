@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EthLib Merkle root binding dichotomy exact: same root, leaves agree and search silent, or leaves differ and a valid collision fires (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2941-9dd995c10a9c-0d05e7bce1e5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378257290",
-      "updatedAt": "2026-12-19T11:53:06.321Z",
+      "updatedAt": "2026-12-19T11:53:11.303Z",
       "commentId": 7859106626,
       "githubAuthorId": 280203164,
       "prCreatedAt": "2026-12-19T02:14:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T11:53:11.303Z"
     },
     {
       "id": "pr-2940-ded61a24ba7e-1695d36cd7bb",
