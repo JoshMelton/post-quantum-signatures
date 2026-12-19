@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact threshold-profile frontier over pinned HashSig Winternitz digits",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2931-0c810130b79e-2b7a1b9cf7b3.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378026027",
-      "updatedAt": "2026-12-19T11:23:15.825Z",
+      "updatedAt": "2026-12-19T11:23:22.179Z",
       "commentId": 7858522741,
       "githubAuthorId": 283518266,
       "prCreatedAt": "2026-12-19T01:36:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T11:23:22.179Z"
     },
     {
       "id": "pr-2930-9613bda213ab-66416673201e",
