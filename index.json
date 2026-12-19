@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact path characterization of OptimalOTS DAG visited and evaluated sets: parent closure modulo disclosure",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2824-7c05cdcf2da7-009f3a80f376.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50377213830",
-      "updatedAt": "2026-12-19T05:53:56.016Z",
+      "updatedAt": "2026-12-19T05:54:01.400Z",
       "commentId": 7851185518,
       "githubAuthorId": 111053098,
       "prCreatedAt": "2026-12-18T19:30:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T05:54:01.400Z"
     },
     {
       "id": "pr-2822-2691ed73ba03-a40d33dc014c",
