@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact EthLib prefix-strip frontier for signature byte fields: dropPrefix? accepts iff exact prefix, rejects iff none, nested residuals comparable (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2904-82a3630e1677-65628a84bce1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50377694061",
-      "updatedAt": "2026-12-19T10:01:49.026Z",
+      "updatedAt": "2026-12-19T10:01:54.539Z",
       "commentId": 7857453573,
       "githubAuthorId": 282213139,
       "prCreatedAt": "2026-12-19T00:32:25Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T10:01:54.539Z"
     },
     {
       "id": "pr-2903-ad8ad18ba062-b6d565cf7a58",
