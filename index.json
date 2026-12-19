@@ -20,13 +20,30 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2961-0c509d7065e8-c68e2946d6ff",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1036-7db71c1d83f2-d2854ba9cb27",
+            "points": "86",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure is demonstrated: the downstream construction uses the earlier artifact's Derand.realBlock as its ratchet primitive, and its proof applies Derand.prf at each hybrid hop, together with fixed-permutation averaging and query-cost lemmas. These components supply the construction-specific hash-security argument; replacing them would require a substantial new proof, not merely changing an import. This credits demonstrated reuse, not discovery of established cryptographic techniques.",
+            "reason_hash": "dfd92af39daedc815c668e962caffd58bcec912f7ef88efeaa2ce7f864bd69ed"
+          }
+        ],
+        "reason": "Award two bands, totaling 86 points from the existing 130-point reserve. The bounded dependency excerpt, downstream account of specific uses, and independently verified proof-body use support this allocation. The dependency contributes a distinct security lemma used within a new composed result; the supplied evidence does not indicate artificial splitting, circular attribution, or duplicate allocation. Band3 is not justified by the demonstrated impact. The remaining 44 points return to the downstream contributor; the upfront payout remains unchanged, with no additional issuance or recursive pr"
+      },
       "dependencies": [
         "pr-1036-7db71c1d83f2-d2854ba9cb27"
       ],
       "report": "reports/pr-2961-0c509d7065e8-c68e2946d6ff.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378558062",
-      "updatedAt": "2026-12-19T13:35:25.390Z",
+      "updatedAt": "2026-12-19T13:35:29.673Z",
       "commentId": 7859853494,
       "githubAuthorId": 56756534,
       "prCreatedAt": "2026-12-19T03:09:22Z",
