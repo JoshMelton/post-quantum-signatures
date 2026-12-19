@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact block-separated OTS frontier: transversal capacity, maximizer classification, two-signature exposure, deployed leanSPHINCS chain count",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2864-659ab4a7ab15-eadf7d3cdc5a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50377694061",
-      "updatedAt": "2026-12-19T08:21:29.946Z",
+      "updatedAt": "2026-12-19T08:21:34.156Z",
       "commentId": 7861844576,
       "githubAuthorId": 280226582,
       "prCreatedAt": "2026-12-18T21:49:24Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T08:21:34.156Z"
     },
     {
       "id": "pr-2862-345a4c52ce9c-77fbca3b4dbf",
