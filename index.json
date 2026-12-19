@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "OptimalOTS children exact frontier: out-degree at most size-1-index, last node childless, root is a child (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2742-1f67d463d20d-86d81f8a5200.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50376767657",
-      "updatedAt": "2026-12-19T02:36:37.238Z",
+      "updatedAt": "2026-12-19T02:36:41.899Z",
       "commentId": 7842565232,
       "githubAuthorId": 283517659,
       "prCreatedAt": "2026-12-18T13:58:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T02:36:41.899Z"
     },
     {
       "id": "pr-2741-bb52301f4f78-681dbdbcb18b",
