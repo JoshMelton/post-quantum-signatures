@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Perfect-matching disclosure OTS frontier: (2m-1)!! capacity, sharp r-exposure, 29 edges in 48-slot leanXMSS envelope (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2975-b18df3dc1623-71d0fc51dd8c.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378558062",
-      "updatedAt": "2026-12-19T14:05:18.324Z",
+      "updatedAt": "2026-12-19T14:05:23.099Z",
       "commentId": 7860124245,
       "githubAuthorId": 281311793,
       "prCreatedAt": "2026-12-19T03:28:55Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:05:23.099Z"
     },
     {
       "id": "pr-2971-2e714bba2240-907cd6281b15",
