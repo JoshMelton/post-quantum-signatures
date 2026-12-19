@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Certify 2,536- and 2,732-byte PORS+FP profiles under the Regime B signer cap",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2796-b184aac1027f-95f6d9439aab.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50376767657",
-      "updatedAt": "2026-12-19T04:40:44.682Z",
+      "updatedAt": "2026-12-19T04:40:48.947Z",
       "commentId": 7848609081,
       "githubAuthorId": 1659870,
       "prCreatedAt": "2026-12-18T17:44:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T04:40:48.947Z"
     },
     {
       "id": "pr-2795-174bdf92fbdc-9aeade95bd68",
