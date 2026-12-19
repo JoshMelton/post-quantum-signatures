@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact neighbour-sum drift of the pinned HashSig WOTS+C one-swap graph, and cap-1 coordinate eigenfunction (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2627-02cc2be9b16a-22571f2d3bc2.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378558062",
-      "updatedAt": "2026-12-19T14:17:28.991Z",
+      "updatedAt": "2026-12-19T14:17:33.713Z",
       "commentId": 7867999080,
       "githubAuthorId": 318131726,
       "prCreatedAt": "2026-12-17T06:03:49Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:17:33.713Z"
     },
     {
       "id": "pr-2981-2c9064f143af-d3814652c3dd",
