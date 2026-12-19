@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-2961-0c509d7065e8-c68e2946d6ff",
+      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 2961,
+      "head": "0c509d7065e88d049b2e06b9931471b7f0d17282",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
+      "protocolCommit": "6789310bef685a028fe1d16211f234aecf466297",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Forward-secure signatures from a Keccak-256 seed ratchet over any scheme of leanVM's SUF-CMA game: adaptive break-ins cost tau+1 bits (formal)",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-1036-7db71c1d83f2-d2854ba9cb27"
+      ],
+      "report": "reports/pr-2961-0c509d7065e8-c68e2946d6ff.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378558062",
+      "updatedAt": "2026-12-19T13:33:08.496Z",
+      "commentId": 7859853494,
+      "creditDueAt": 1797687014356,
+      "githubAuthorId": 56756534,
+      "prCreatedAt": "2026-12-19T03:09:22Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-2972-7bbb28ef60a8-bf9ef33e9ead",
       "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
       "chainId": 61999,
@@ -68,34 +96,6 @@
       "creditDueAt": 1797687105772,
       "githubAuthorId": 283517659,
       "prCreatedAt": "2026-12-19T03:13:33Z",
-      "needsResume": true
-    },
-    {
-      "id": "pr-2961-0c509d7065e8-c68e2946d6ff",
-      "contract": "0x0d4e5dDD6F1f96D4b7f0fC6803A3933ec695C1e7",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 2961,
-      "head": "0c509d7065e88d049b2e06b9931471b7f0d17282",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "1a1c83a65cbb556247736d0252796d6b951bdeee28ec501d3ab3804a6a430865",
-      "protocolCommit": "6789310bef685a028fe1d16211f234aecf466297",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Forward-secure signatures from a Keccak-256 seed ratchet over any scheme of leanVM's SUF-CMA game: adaptive break-ins cost tau+1 bits (formal)",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-1036-7db71c1d83f2-d2854ba9cb27"
-      ],
-      "report": "reports/pr-2961-0c509d7065e8-c68e2946d6ff.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50378558062",
-      "updatedAt": "2026-12-19T13:29:48.308Z",
-      "commentId": 7859853494,
-      "creditDueAt": 1797687014356,
-      "githubAuthorId": 56756534,
-      "prCreatedAt": "2026-12-19T03:09:22Z",
       "needsResume": true
     },
     {
