@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "OptimalOTS DAG reconstruct support exact: reachable iff disclosed, zero-padded and det-consistent; disclosure fiber (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2859-607846a6bb43-0ebf9f4d2716.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50377213830",
-      "updatedAt": "2026-12-19T07:50:44.654Z",
+      "updatedAt": "2026-12-19T07:50:49.624Z",
       "commentId": 7862066461,
       "githubAuthorId": 280399015,
       "prCreatedAt": "2026-12-18T21:35:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T07:50:49.624Z"
     },
     {
       "id": "pr-2858-e484993592d1-2efe262657ca",
