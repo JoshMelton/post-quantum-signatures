@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Contiguous-bloc coefficient cancellation exact frontier: Davenport bound m-1, extremal prefix-profile classification, pinned 2^127 threshold",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2867-71fc522add89-cdde2a0d3548.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50377694061",
-      "updatedAt": "2026-12-19T08:33:01.760Z",
+      "updatedAt": "2026-12-19T08:33:06.956Z",
       "commentId": 7854662960,
       "githubAuthorId": 279673904,
       "prCreatedAt": "2026-12-18T22:01:06Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T08:33:06.956Z"
     },
     {
       "id": "pr-2866-e48b2187aebe-4e9a9e6e36d4",
