@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact leanXMSS hash-chain rho-iteration frontier: preperiod + period at most 1556, both extremes sharp, no-tail iff injective (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2740-278ba872634c-dd251f39c17a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/50376767657",
-      "updatedAt": "2026-12-19T02:23:26.863Z",
+      "updatedAt": "2026-12-19T02:23:32.163Z",
       "commentId": 7842420563,
       "githubAuthorId": 279907293,
       "prCreatedAt": "2026-12-18T13:51:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T02:23:32.163Z"
     },
     {
       "id": "pr-2737-b9aef2b7fa87-87f6d10ad1eb",
