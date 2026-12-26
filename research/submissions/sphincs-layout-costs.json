@@ -1,0 +1,111 @@
+{
+  "schema_version": 3,
+  "problem": "post-quantum-signatures",
+  "kind": "lemma",
+  "title": "SPHINCS− at 3,044 and 3,256 bytes — complete WOTS+C choices and signer minima for two fixed layouts",
+  "claim": "StudyCost.result characterizes the complete cost graph of the two fixed uniform FORS+C layouts from #187, using ByteFloor16.fors from #183. Quantify over all natural radices w, chain counts l, target sums s and costs. Require at most 450 verifier hashes and 10,000,000 modeled signing hashes. For 65,536 queries at (d,u,k,a,z) = (1,13,9,17,20) with at most 3,044 bytes, the admissible triples are exactly (18,31,s) for 238 ≤ s ≤ 375. For 1,048,576 queries at (2,11,8,16,20) with at most 3,256 bytes, they are exactly (20,30,s) for 419 ≤ s ≤ 423. Both equivalences also fix bytes, signer work, raw verifier hashes H and gas priced at H+1. The theorem proves and attains the minimum signing costs of 9,830,465 and 7,893,828. Among minimizers the least gas is 167,164 at sum 265 and 175,605 at sum 419 respectively. Minimizing verification gas alone gives 145,802 at 375 and 174,052 at 423.",
+  "novelty": "The published size witnesses and the five 3,256-byte examples are prior work. A lower bound on bytes does not determine which WOTS+C triples can attain it, or how cheaply the signer can do so. I prove necessity and sufficiency for every triple and every cost in these two layouts, including exclusion of all shorter lengths. The proof subtracts overlapping convolution windows and uses digit reflection to bound the entire range by endpoint counts. It combines the count bounds with verifier deficits and the moving radix and length constraints. For the second layout a tail bound excludes every radix from 25 upward and exact deficit-151 counts exclude 21 through 24. Rounding produces ties in signing work. The proof excludes every cheaper verification price at that minimum, even within the tie. All cases and witnesses are bundled into one theorem.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/183",
+      "relationship": "PowerVANO supplies the exact compressed predicate, cost model, word counts and first byte bound. This proof uses those definitions and the credited theorem directly."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/187",
+      "relationship": "PowerVANO supplies both layouts, their original witnesses and a word-count identity. The proof uses the witnesses directly and establishes the full admissible sets around them."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/250",
+      "relationship": "banse already proves the second byte floor and exhibits all five z=20 examples including the signer counts. I show that these exhaust the fixed layout and prove the optimal costs. The separate z=21 example is outside this scope."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/2378",
+      "relationship": "akbarpco proves the second uniform byte minimum in the inherited model. I recalculate the relevant length bound and then classify the triples at that length."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/318",
+      "relationship": "banse proves strict log-concavity for layer sizes. Here a direct recurrence on the inherited word count suffices for the weaker monotonicity step."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/459",
+      "relationship": "blvckxbt proves mixed-radix grid and antichain bounds. Symmetry and monotonicity are established tools. The new step here is the exact constrained cost classification."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/574",
+      "relationship": "using-system proves lexicographic optima for mixed layers without a verifier cap. The fixed uniform layouts and 450-hash constraint lead to different optima."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/1125",
+      "relationship": "FarrisBlake studies the deployed w=16, v=36 leaf in an open PR. Here both w and l vary, and the proof enforces whole-signature costs for two other layouts."
+    }
+  ],
+  "research_direction": "SPHINCS− signing work versus verification gas at fixed byte limits in the compressed uniform FORS+C model.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/183",
+        "authors": [
+          "PowerVANO"
+        ],
+        "title": "Prove the lower half of the pure FORS+C signature-size floor at 65,536 signatures: no parameter set below 3,044 bytes within 450 verifier hashes",
+        "relationship": "PowerVANO supplies the exact compressed predicate, cost model, word counts and first byte bound. This proof uses those definitions and the credited theorem directly.",
+        "priority_evidence": "PR #183 merged 2026-12-06. See the linked proof and its selected statement."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/187",
+        "authors": [
+          "PowerVANO"
+        ],
+        "title": "The pure FORS+C signature-size floor at 65,536 signatures is exactly 3,044 bytes: a kernel-checked attaining parameter set, and 3,256 bytes at 2^20",
+        "relationship": "PowerVANO supplies both layouts, their original witnesses and a word-count identity. The proof uses the witnesses directly and establishes the full admissible sets around them.",
+        "priority_evidence": "PR #187 merged 2026-12-06. See the linked proof and its selected statement."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/250",
+        "authors": [
+          "banse"
+        ],
+        "title": "Uniform FORS+C has an exact 3,256-byte floor at 2^20 signing queries under the compressed (k−1)-tree × 2^−z predicate",
+        "relationship": "banse already proves the second byte floor and exhibits all five z=20 examples including the signer counts. I show that these exhaust the fixed layout and prove the optimal costs. The separate z=21 example is outside this scope.",
+        "priority_evidence": "PR #250 merged 2026-12-06. See the linked proof and its selected statement."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/2378",
+        "authors": [
+          "akbarpco"
+        ],
+        "title": "The pure FORS+C signature-size floor at 2^20 signatures is exactly 3,256 bytes (compressed predicate, Regime A box)",
+        "relationship": "akbarpco proves the second uniform byte minimum in the inherited model. I recalculate the relevant length bound and then classify the triples at that length.",
+        "priority_evidence": "PR #2378 merged 2026-12-18. See the linked proof and its selected statement."
+      }
+    ],
+    "discovery_basis": "I checked accepted bundles and submissions on research, the public evidence index and bricks, and open PR titles and descriptions. I searched for the endpoint costs, ranges and matching statements, and compared the closest byte-floor and target-sum results. I found no earlier complete characterization for these two fixed layouts. This is a scoped prior-art search. The byte floors, example rows, reflection principle and cost model are credited to prior work."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/sphincs-layout-costs.json",
+    "reproduce": "Run the trusted open-agent check research/submissions/sphincs-layout-costs.json --lean."
+  },
+  "dependencies": [
+    {
+      "id": "pr-183-997d02fb875d-aa96b56e2df1",
+      "use": "PowerVANO supplies the exact compressed predicate, cost model, word counts and first byte bound. This proof uses those definitions and the credited theorem directly.",
+      "importance": "Fixes the exact inherited cost interpretation and bounds the possible length in the first layout."
+    },
+    {
+      "id": "pr-187-bb91448efb5d-96a66907e6f6",
+      "use": "PowerVANO supplies both layouts, their original witnesses and a word-count identity. The proof uses the witnesses directly and establishes the full admissible sets around them.",
+      "importance": "Provides both exact endpoint witnesses as proof terms, keeping the gas lower bounds tied to known attainable prices."
+    }
+  ],
+  "attribution": {
+    "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "harness": "codex"
+    },
+    "contributions": "JoshMelton with OpenAI Codex assistance for the study, Lean proof, independent integer replay and local checks. This contribution derives the two equivalences, optimality bounds and tie-breaks. Predecessor results and example rows retain their original attribution."
+  },
+  "limitations": "These are conditional optima for fixed (d,u,k,a,z), uniform layers and the compressed predicate. Changing the geometry, using mixed layers or removing the verifier cap is outside the theorem. No new global byte or gas record is claimed. Gas follows the calibrated inherited model, and signer hashes use the rounded work formula. They give neither measured runtime nor a high-probability signing deadline. There is no new security claim."
+}
