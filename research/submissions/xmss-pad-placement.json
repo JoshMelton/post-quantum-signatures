@@ -1,0 +1,88 @@
+{
+  "schema_version": 3,
+  "problem": "post-quantum-signatures",
+  "kind": "lemma",
+  "title": "Maximize buffer reuse across sparse leanXMSS top layers while opening every active leaf to one root",
+  "claim": "For a split h+t=32 start from n positive consecutive height-h roots at positions a through a+n−1, with a+n ≤ 2^t. On each row fill missing siblings with arbitrary digests indexed by level and position. Hash adjacent pairs using the absolute level and parent position. XmssPad.result proves there is one final root at position zero. For every leaf in those blocks, both children of every upper path step are in bounds. The pinned LeanXmss.Verification.treeFold on the constructed path and the honest leaf equals that common sparse root. This holds for every parameter, seed and deterministic Keccak state map.\n\nWith incoming capacity equal to the unpadded length on each row, let G be the number of digest slots whose allocation is avoided by retaining an already paired vector instead of copying it. Count all t+1 layers. A row saves n iff a and n are even, otherwise zero. Continue with floor(a/2) and ceil(((a mod 2)+n)/2). I prove this recurrence for the actual row builder, G(t,a,n) ≤ G(t,0,n) ≤ 2n−2, and G(t,0,2^t)=2^(t+1)−2. The zero start always attains the maximum for a fixed width, possibly with ties. At t=16 the last identity gives 131,070 avoided slots.",
+  "novelty": "The exact gain is sensitive to alignment at every parent level. A misaligned even-width interval may create an extra parent and improve later reuse. To bound that tradeoff I first bound the entire saving below a row of width m by 2m−2. When the next widths disagree, an odd start loses the entire current even width, enough to cover that upper bound on every remaining saving. At odd widths the two parities have identical next widths. This proves global optimality without enumerating offsets. The functional proof tracks the true unpadded endpoints through the same rows that the meter charges. It transports each active index through those endpoints and pairs it with its sibling under the pinned node address, including the two potentially artificial boundaries.",
+  "limitations": "The comparison concerns layouts chosen before generating a key. Different starts or boundary values may produce different roots. It gives no way to relocate an issued key. The equality is to the sparse root, which can differ from the full tree. The cost model counts the full requested capacity of a right-only growth even if an allocator can grow in place. It excludes spare capacity, object headers, allocator rounding, parent computation, peak memory, execution time and gas. The proof uses the deterministic pinned LeanVM definitions. It does not certify compiled leanSig, its distinct Poseidon parameters or a particular allocator. The 32-byte Rust measurement is separate from the mathematical slot count. No changes to signature verification or security assumptions are proposed.",
+  "research_direction": "Exact costs of constructing sparse upper trees with verified leanXMSS authentication paths.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/519",
+      "relationship": "Provides the preparation-window and correctness argument for a generalized leanSig model with arbitrary dummy padding. I take sparse correctness as precedent. The new objective charges avoided padding requests on the rows read by the pinned leanXMSS fold and optimizes the start position at every active width."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/2252",
+      "relationship": "Counts the extra parent hashes of a padded bottom-tree builder, including its general-height arithmetic. I count requests for payload slots during top-layer construction. Neither the number of hashes nor the shape of a given run changes when its incoming buffers are reused."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/5206",
+      "relationship": "My earlier full-tree result varies split height and complete-block cache count to minimize resident digest entries. This proof fixes the split, allows a sparse interval with arbitrary boundary digests, and optimizes cumulative allocation requests over placements. Retained padding is unchanged."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/2506",
+      "relationship": "Splits the pinned path fold at any height in a lawful monad. I use deterministic evaluation and build the contiguous rows supplying both children of each fold step."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/4739",
+      "relationship": "Counts changed blocks when copying a masked path into a serialized signature. Here the cost is the payload capacity of separate allocations avoided during tree construction, independent of byte-level alignment."
+    }
+  ],
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/519",
+        "authors": [
+          "misaka-eth"
+        ],
+        "title": "leanSig top-bottom generalized XMSS is correct across advance_preparation, and its window covers every requested epoch (formal) (formal)",
+        "relationship": "Provides the preparation-window and correctness argument for a generalized leanSig model with arbitrary dummy padding. I take sparse correctness as precedent. The new objective charges avoided padding requests on the rows read by the pinned leanXMSS fold and optimizes the start position at every active width.",
+        "priority_evidence": "Public PR #519, revision 6453148b88e834343132047284c1e758a1fdddba."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/2252",
+        "authors": [
+          "misaka-eth"
+        ],
+        "title": "Exact node-hash law of leanSig's top-bottom Merkle trees: bottom tree 2^16+15, full keygen 2^32+2^20-1",
+        "relationship": "Counts the extra parent hashes of a padded bottom-tree builder, including its general-height arithmetic. I count requests for payload slots during top-layer construction. Neither the number of hashes nor the shape of a given run changes when its incoming buffers are reused.",
+        "priority_evidence": "Public PR #2252, revision 69ab45099869bdbe047adb50ba0d827160f66f1a."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/5206",
+        "authors": [
+          "JoshMelton"
+        ],
+        "title": "leanXMSS split trees recover every signing path and minimize digest storage for any full-block cache count",
+        "relationship": "My earlier full-tree result varies split height and complete-block cache count to minimize resident digest entries. This proof fixes the split, allows a sparse interval with arbitrary boundary digests, and optimizes cumulative allocation requests over placements. Retained padding is unchanged.",
+        "priority_evidence": "Public PR #5206, revision 546896f0eb1d26ec8a6d30b637ee1df8db5c37b8."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/2506",
+        "authors": [
+          "sinthiyapervin-eng"
+        ],
+        "title": "Pinned leanXMSS treeFold splits exactly at every level: intermediate node, shifted path and node tags, any lawful monad (formal)",
+        "relationship": "Splits the pinned path fold at any height in a lawful monad. I use deterministic evaluation and build the contiguous rows supplying both children of each fold step.",
+        "priority_evidence": "Public PR #2506, revision 3a17ad0b5c7476f7b284e8a5f9b5cd6288d8ec17."
+      }
+    ],
+    "discovery_basis": "I compared the public work cited here against the research branch, pending submissions and evidence titles. The design is motivated by HashTreeLayer::padded in leanEthereum/leanSig at c08a3bae. The new proof is written against leanEthereum/leanVM at b813e679, formal/Statement/LeanXmss.lean. It uses no earlier proof artifacts as Lean dependencies."
+  },
+  "dependencies": [],
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/xmss-pad-placement.json",
+    "reproduce": "Run pnp check research/submissions/xmss-pad-placement.json --lean under Signatures Policy v7. Inspect XmssPad.result, connect, trace, meter_eq and optimal."
+  },
+  "attribution": {
+    "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "harness": "codex"
+    },
+    "contributions": "JoshMelton with OpenAI Codex assistance for the original Lean implementation, optimality and path proofs, verification and prior-work comparison. Related results and sources are credited above."
+  }
+}
