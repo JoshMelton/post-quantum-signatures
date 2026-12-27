@@ -1,0 +1,111 @@
+{
+  "schema_version": 3,
+  "problem": "post-quantum-signatures",
+  "kind": "lemma",
+  "title": "SPHINCS− signing deadlines to the nearest hash and the cheapest verifier at every budget",
+  "claim": "Signer.budget characterizes all attainable (WOTS+C target sum, verification gas) pairs at every natural signing budget h for completion probability at least 99% or 99.9%. It proves infeasibility below the first threshold and certifies the unique least-gas sum whenever a solution exists. Fix the uniform two-layer FORS+C geometry of #187 at 2^20 queries, (d,u,k,a,z) = (2,11,8,16,20). Retain the #183 caps of 450 raw verification hashes and 10 million rounded signing hashes and impose 3,256 bytes. Quantify over all radices, lengths and sums under these constraints. The VCVio uniform experiment pays 3,842,040 fixed hashes, then shares the remaining budget among stages costing 2, 1 and 1 hashes per attempt. Unused draws are padding. A finite encoding exists at every h and the theorem holds for every such bijection. For sums 419 through 423 the first 99% budgets are 16121431, 16734957, 17533217, 18567644, 19895328. At 99.9% they are 20959226, 21598684, 22471190, 23676077, 25326948. Gas is respectively 175605, 175217, 174829, 174440, 174052. Each cutoff is inclusive. For example, the 99% minimum falls from 174829 to 174440 when the budget rises from 18567643 to 18567644. Under the compressed (k−1)-tree FORS+C predicate the tuples (sig_bytes, raw verifier_hashes, eip7623_total_gas, rounded signing_hashes, q_s) are (3256,449,175605,7893828,1048576), (3256,447,175217,8213642,1048576), (3256,445,174829,8589734,1048576), (3256,443,174440,9032656,1048576), (3256,441,174052,9555062,1048576).",
+  "novelty": "The new result is an exact decision rule for every budget, with both directions proved from a finite uniform experiment. I prove a weighted count invariant for arbitrary terminal payouts on four states. It turns the oracle event into an integer comparison. The remaining single attempt changes the weight of paths with one stage outstanding. A cancellation identity and two outward-rounded power bounds certify both sides of each transition without enumerating millions of attempts. Monotonicity then extends each pair of checks to all budgets, and the proof rules out every cheaper admissible triple. The general pooling model, parity and directed rounding have precedents. #5139 studies the general pooled law. #327 certifies thresholds for different profiles. #279 addresses one deadline. #218 already prints both values for sum 423. Here the complete feasibility relation and the optimum are linked to VCVio and the original layout predicate in one Lean theorem. The previous layout argument in #4924 is reused only as an intermediate lemma.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/5139",
+      "relationship": "halihalibt proves general pooled retry laws and order invariance. Costs 2, 1, 1 fit that model. I prove a uniform finite-path interpretation and certify the exact price schedule."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/218",
+      "relationship": "blvckxbt gives both sum-423 quantiles in the #187 row of the public note. I credit both figures, prove them formally and cover every admissible sum."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/327",
+      "relationship": "banse verifies adjacent quantiles for seven other profiles with parity and directed rounding. I use a weighted state-count proof from a uniform sample and derive the optimum across all budgets."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/279",
+      "relationship": "playfaculty minimizes verification gas at one 50,000-hash deadline in another design space. This result covers all integer deadlines for two completion levels in the fixed #187 geometry."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/187",
+      "relationship": "PowerVANO supplies the sum-423 witness used for the last price, along with the exact word-count identity and layout constants. Its dependency #183 supplies the underlying predicate, counts and length bounds."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/693",
+      "relationship": "ibexyz proves WOTS+C reflection and support. I equate the intrinsic word count to the recursive count, then use both implications directly to bound the admissible sums."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/250",
+      "relationship": "banse lists all five z=20 profiles and their rounded costs. These parameter settings are prior work. The separate z=21 case is outside the theorem."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/4924",
+      "relationship": "My earlier uncredited layout proof supplied the fixed-cost admissibility calculation. The relevant portion is included in source. That result made no event-probability or deadline claim."
+    }
+  ],
+  "research_direction": "SPHINCS− signer retry distributions and verification cost under an exact per-signature deadline",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/5139",
+        "authors": [
+          "halihalibt"
+        ],
+        "title": "Heterogeneous-cost pooled retry budget exact: order-free, dominates caps (formal)",
+        "relationship": "halihalibt proves general pooled retry laws and order invariance. Costs 2, 1, 1 fit that model. I prove a uniform finite-path interpretation and certify the exact price schedule.",
+        "priority_evidence": "Public PR #5139, source revision 5696f024582f074d1a255c5896034431498483fb."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/218",
+        "authors": [
+          "blvckxbt"
+        ],
+        "title": "Research note: exact signing-latency tails and sub-10M deadline reversals across the credited FORS+C frontier",
+        "relationship": "blvckxbt gives both sum-423 quantiles in the #187 row of the public note. I credit both figures, prove them formally and cover every admissible sum.",
+        "priority_evidence": "Public PR #218, source revision e295c88e66466f508e3b2580de807cc948528ce4."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/327",
+        "authors": [
+          "banse"
+        ],
+        "title": "Least 99% and 99.9% signing budgets for all seven #237 profiles and P5’s 50,000-hash miss probability, kernel-checked",
+        "relationship": "banse verifies adjacent quantiles for seven other profiles with parity and directed rounding. I use a weighted state-count proof from a uniform sample and derive the optimum across all budgets.",
+        "priority_evidence": "Public PR #327, source revision da515e9498fba0b2a97377d0485c22b08d82050d."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/187",
+        "authors": [
+          "PowerVANO"
+        ],
+        "title": "The pure FORS+C signature-size floor at 65,536 signatures is exactly 3,044 bytes: a kernel-checked attaining parameter set, and 3,256 bytes at 2^20",
+        "relationship": "PowerVANO supplies the sum-423 witness used for the last price, along with the exact word-count identity and layout constants. Its dependency #183 supplies the underlying predicate, counts and length bounds.",
+        "priority_evidence": "Public PR #187, source revision bb91448efb5d0a13bd04ea9104cd762b9200a2ff."
+      }
+    ],
+    "discovery_basis": "I checked the research snapshot c3ae807f, credited statements, public notes and overlapping PRs including the source of #5139. I found the two sum-423 cutoffs in #218 and no equivalent of the complete theorem. This is a scoped comparison. The model and predicate are from #183 via #187. See also the layout bound in #2378, #252 on numerical tails and #533 on shared caps."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/sphincs-signer-deadlines.json",
+    "reproduce": "Run pnp check research/submissions/sphincs-signer-deadlines.json --lean on the pinned Signatures setup."
+  },
+  "dependencies": [
+    {
+      "id": "pr-187-bb91448efb5d-96a66907e6f6",
+      "use": "PowerVANO supplies the sum-423 witness used for the last price, along with the exact word-count identity and layout constants. Its dependency #183 supplies the underlying predicate, counts and length bounds.",
+      "importance": "The endpoint is the cheapest choice once its deadline fits. The exact count identity supplies the word weights for the other four choices. Its dependency #183 supplies the original predicates."
+    },
+    {
+      "id": "pr-693-b4e46c62209f-44dddb8f8243",
+      "use": "ibexyz proves WOTS+C reflection and support. I equate the intrinsic word count to the recursive count, then use both implications directly to bound the admissible sums.",
+      "importance": "Reflection moves upper-tail count comparisons into the monotone lower half. The support theorem rules out positive counts beyond the last possible digit sum."
+    }
+  ],
+  "attribution": {
+    "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "harness": "codex"
+    },
+    "contributions": "JoshMelton with OpenAI Codex assistance for the finite-path proof, weighted comparison, all-budget optimization, independent arithmetic checks and attribution review. Existing parameters, pooled retry law and earlier numerical results are credited above."
+  },
+  "limitations": "The result concerns the stated padded independent uniform experiment, the compressed predicate and one uniform geometry. The initial fixed work, trial prices and probability model are assumptions. Gas uses the calibrated raw count plus one. Real signer runtime, implementation equivalence, other geometries, other target probabilities, cryptographic security and a global gas record are outside the claim."
+}
