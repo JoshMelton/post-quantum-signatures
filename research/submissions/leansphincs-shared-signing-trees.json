@@ -1,0 +1,101 @@
+{
+  "schema_version": 3,
+  "problem": "post-quantum-signatures",
+  "kind": "lemma",
+  "title": "Batch leanSPHINCS signing with one tree build and one upper OTS search per reached tree",
+  "claim": "TreeBatch.result proves that a concrete batch signer returns exactly the ordered list of signWithExpandedKey results for every pure Keccak-state function, expanded key and finite list of messages. The top tree is built once. Each successful bottom OTS requests its height-eight tree. Distinct requested trees are built once each and their roots signed once in the middle layer. Only successful middle searches request the next height-eight trees. Their roots are signed at the top. Two return passes construct the individual fields or propagate failure.\n\nAt each height the work list has no duplicates, contains exactly the tree IDs demanded by independent row execution, and is shortest among lists covering every demand. Its length is strictly smaller than the independent request count exactly when that request list contains a repeat. The second comparison uses the original per-row multiplicities, even when the first pass already coalesced several of those rows. No assumption on search success or independence of the indices is used.",
+  "novelty": "Building on the shared-stage observation of #3604, the signer groups before it knows the incoming root or the next counter. Lift the requested tree ID to a representative full index by zeroing the lower bits. The parent tree and leaf are unchanged. Every surviving request therefore calls the same upper OTS on the same native tree root, including when that entire search fails. A continuation retains the individual lower opening and selects the right sibling nodes from the shared levels. A failed request contributes no key at the next pass. This gives an executable replacement for a list of scalar signer calls and a criterion for when each pass saves whole native tree builds.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/3604",
+      "relationship": "Shows equality of two upper-stage programs for two indices with the same bottom tree and a common input root. Here the batch coalesces before computing that root. It also regroups different bottom trees with one middle tree, handles ordered outputs and proves two minimal work lists."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/511",
+      "relationship": "Gives agreement of layer fields among signatures returned for the same one-time key. We compute a batch without first producing those signatures, including the cases where no signature is returned."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/1321",
+      "relationship": "Factors out the top levels built by key generation. We also avoid rebuilding both lower levels of trees and repeating the upper OTS searches where their requests coincide."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/5990",
+      "relationship": "Prices upper signature replication over shards of the entire index space. The two lists here depend on actual messages and successful searches. Each shared service returns both levels and an upper signature, or a failure."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/4518",
+      "relationship": "Memoizes verification by matching an incoming digest and a serialized opening. In signing these values are outputs. A lower tree address suffices before computing the root and selecting the upper counter."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/586",
+      "relationship": "The reference verifier count is 515 Keccak-f permutations on acceptance. We account for a different unit, Keccak-256 invocations, when illustrating batch signing work."
+    },
+    {
+      "reference": "https://github.com/leanEthereum/leanVM/pull/1208",
+      "relationship": "The expanded implementation retains its top tree between signatures. The present change also shares non-top tree builds and upper counter searches in the pinned 16-byte model. No equivalence or timing claim is made about that later Rust implementation."
+    },
+    {
+      "reference": "https://github.com/leanEthereum/leanVM/blob/b813e6792f81be77b6b6bef8baae539a0426fe48/formal/Statement/LeanSphincs.lean#L733-L844",
+      "relationship": "Defines the native signWithExpandedKey, otsSign, treeLevels, signLayer, FORS opening and all three signature layers. We use those declarations directly."
+    }
+  ],
+  "research_direction": "Reduce the work of stateless leanSPHINCS signing batches on the pinned native implementation.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/3604",
+        "title": "Reusing the two upper leanSPHINCS signing stages by bottom-tree index",
+        "authors": [
+          "halihalibt"
+        ],
+        "relationship": "Shows equality of two upper-stage programs for two indices with the same bottom tree and a common input root. Here the batch coalesces before computing that root. It also regroups different bottom trees with one middle tree, handles ordered outputs and proves two minimal work lists.",
+        "priority_evidence": "Public PR opened 2026-12-20T18:54:00Z."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/511",
+        "title": "leanSPHINCS stateless signer: every WOTS+C key signs one message with its least counter and reveals one codeword, over every Keccak permutation (formal) (formal)",
+        "authors": [
+          "misaka-eth"
+        ],
+        "relationship": "Gives agreement of layer fields among signatures returned for the same one-time key. We compute a batch without first producing those signatures, including the cases where no signature is returned.",
+        "priority_evidence": "Public PR opened 2026-12-10T00:05:38Z."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/1321",
+        "title": "leanSPHINCS top-tree cache: the pinned signer factors through keygen's tree, so a cached signer is identical and costs exactly 271,359 fewer Keccak-f (formal)",
+        "authors": [
+          "DikaCream"
+        ],
+        "relationship": "Factors out the top levels built by key generation. We also avoid rebuilding both lower levels of trees and repeating the upper OTS searches where their requests coincide.",
+        "priority_evidence": "Public PR opened 2026-12-13T22:45:14Z."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/5990",
+        "title": "Exact leanSPHINCS hypertree shard replication frontier: 2^k shards, upper signatures 263168 to 2S copies, thresholds 1024 and 262144, sharp (formal)",
+        "authors": [
+          "badidoyoclipper"
+        ],
+        "relationship": "Prices upper signature replication over shards of the entire index space. The two lists here depend on actual messages and successful searches. Each shared service returns both levels and an upper signature, or a failure.",
+        "priority_evidence": "Public PR opened 2026-12-31T01:38:01Z."
+      }
+    ],
+    "discovery_basis": "Compared the cached ETHPQ bricks, credited ledger and open signatures titles with 210 local research submissions about SPHINCS, hypertrees, caching and related batch algorithms. Inspected the exact pinned signer source, #3604 and the later leanVM #1208 description. This bounded review may miss concurrent work."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/leansphincs-shared-signing-trees.json",
+    "reproduce": "Run pnp check research/submissions/leansphincs-shared-signing-trees.json --lean with the pinned post-quantum-signatures Policy v7 environment on Lean 4.36.0. Check TreeBatch.result."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    "contributions": "Developed with Codex. Designed the two demand lists and reverse assembly, proved the address and failure cases against native signing and the minimum coverage and strict saving properties. The proof uses the pinned implementation directly and no imported ledger artifact."
+  },
+  "limitations": "One expanded key and deterministic Id callbacks. The result concerns ordered optional signature fields. The minimum concerns coverage by tree IDs only. Lists use linear lookup and retain live tables. Memory, execution time, optimality among other signing algorithms and security are outside the theorem.\n\nFor context the unchanged pinned format has tuple (7740 bytes, 491 verifier Keccak-256 calls on acceptance, 309600 gas under the track formula, S signing calls for the batch, arbitrary list length including 2^16 and 2^20). For n successful rows and L,M distinct reached bottom and middle trees, S = 264191 + 73900 n + 66239 (L+M) + A, with A all encoding trials executed, counting key generation once after expansion. These are explanatory counts, not further formal claims. The verifier uses 515 Keccak-f permutations. The pinned 24-tree FORS is uncompressed. Neither FORS risk predicate is assumed and no security query budget is inferred."
+}
